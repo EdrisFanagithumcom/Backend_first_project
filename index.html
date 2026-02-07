@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src = "https://cdn.tailwindcss.com"> </script>
+</head>
+<body class="bg-gray-100 antialiased flex flex-col font-sans min-h-screen">
+  <nav class="bg-blue-600 p-4 text-white flex justify-between">
+    <div>
+      <h1 class="text-3xl font-bold">AI Blog Generator</h1>
+    </div>
+    <div>
+       <a href="www.google.com" class="text-white hover:underline font-bold">Log Out</a>
+
+ 
+      </div>
+      
+  </nav>
+     <!--main-->
+     <div class=" flex-grow container mx-auto mt-10 px-4 sd:px-0">
+      <div class="text-center max-w-3xl mx-auto bg-white p-6 rounded-xl shadow-md transition-transform hover:scale-105 flex flex-col ">
+       <h2 class="text-2xl font-semibold mb-3">Welcome To AI Blog Generator
+       </h2>
+      <p class="text-gray-800">in this page you can create a blog with your own content and even more!</p>
+      </div>
+      <br>
+      <!--Youtube Part-->
+      <div>
+        <h2 class="text-left text-xl mx-auto font-semibold mt-4 justify-between flex flex-row ">Enter Youtube Link</h2>
+        <div class="flex-grow border border-red-300 rounded-lg w-full bg-white ">
+           <input id="youtubeLink" type="url" placeholder="Enter your link"  >
+        </div>
+        <button id="GenerateBlogBtn">Generate</button>
+       
+      </div>
+    </div>
+    
+</body>
+</html>
